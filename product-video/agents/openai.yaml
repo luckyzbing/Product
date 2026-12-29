@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product · 04 视频与二次编辑"
+  short_description: "制作产品演示片，按需保留无字底片、可编辑文字和排版参数"
+  default_prompt: "使用 $product-video，沿用现有产品画面改片尾联系方式，保留原声。"

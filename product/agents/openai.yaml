@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product · 00 项目入口"
+  short_description: "根据已有资料选择必要步骤，衔接产品建模、视频与验收"
+  default_prompt: "使用 $product，根据这个产品的现有资料开始工作，先给我核对草稿。"

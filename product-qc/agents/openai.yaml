@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product · 05 成品验收"
+  short_description: "复核成片和源工程，定位结构差异、缺帧、错字与交付风险"
+  default_prompt: "使用 $product-qc，验收这版产品片并列出问题帧和最小修复范围。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product · 01 实物核对"
+  short_description: "对照实拍与白模，检查折边、孔位和遮挡，记录已确认范围"
+  default_prompt: "使用 $product-reference-lock，整理这组实拍，指出缺失视角，先让我确认。"

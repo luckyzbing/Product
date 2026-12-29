@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product · 02 参数建模"
+  short_description: "保留可调参数与零件关系，用同一模型输出多角度白模视图"
+  default_prompt: "使用 $product-modeling，按已确认的实拍资料做可编辑白模并输出多视图。"

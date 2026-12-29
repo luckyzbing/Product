@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product · 03 材质与灯光"
+  short_description: "调整工业产品的材质、布光与构图，保存可复用的视觉参数"
+  default_prompt: "使用 $product-visual-style，用现有模型做一张黑色金属试片并保留参数。"
